@@ -1,37 +1,41 @@
-Welcome to the Baymax-1.0 wiki!
+Baymax 1.0 is a health recommender system that recommend users the list of hospitals that have the best-ranking department for their sickness. The recommendation list for users is based on admin's hospital department rankings and which department the user needs. 
+
 
 ## Learning outcomes
 
-- learn and gain a clear understanding of the process of building a software: from ideation, requirement, implemetation, testing and tools to build it
-- create a hospital recommendation for Fulbright students to support them in terms of health care service in HCMC
+- Learn and gain a clear understanding of the process of building a software: requirement engineering, implemetation, testing and tools to build it
+- Create a hospital recommendation for patients to support them to find suitable health care services in Ho Chi Minh City
 
 ## Organization
-
-- Dev team: Huyen Nguyen and Minh Phan
 - Supervisor: Dr. Cuong Nguyen
+- Development team: Huyen Nguyen and Minh Phan
 
 ## Product
 
-a web application on desktop
+A web application on desktop with H2 console
 
 ## Tools
 
-- spring boot, maven, jpa repository, postman
-- github
+- Spring boot, maven, jpa repository, postman
+- Github
 
-## Functions to-be
-
-- Take in admin preferences on rankings of hospital departments
-- Take in user preferences on which deparment they would like to be ranked
-- Return to the user the recommendation list from the user references based on admin's database
-- (advanced) navigate the user's location to direct them to the nearest and best-ranked hospital department
-   
 ## Actors
 
-- Admins
+- Admins: those who have responsibilities to assess and rank hospital departments. They will input the rankings on the database of this recommender system.
 
-- Cilents: Fulbright students
+- Cilents: patients who needs preference to choose the suitable hospital departments that they need.
 
-> - have intensive workload that may affect their health due to the reasons: sleep deprevation, allegies, common cold, stomach-related sickness, physical injuries...
-- many students come from different provinces of VN: they may not know the suitable hospital to come if there is an emergency
-- they do not know much about the process of a medical check up in hospitals
+
+## Features
+
+- Take in admin's rankings of hospital departments
+- Take in users' information on which deparment that they want to go for check-ups and cure.
+- Return to the user the recommendation list from the user references based on the rankings of admin's database
+- (advanced) navigate the user's location to direct them to the nearest and best-ranked hospital department
+   
+
+
+## Process: scrum
+- We have daily scrum meetings at 3PM everyday in 15 minutes
+- We have physical scrum board as well as electronic scrum board to update our process
+ 
